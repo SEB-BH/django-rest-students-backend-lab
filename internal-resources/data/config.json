@@ -1,0 +1,176 @@
+{
+  "org": {
+    "friendlyName": "Modular Curriculum All Courses",
+    "name": "modular-curriculum-all-courses"
+  },
+  "repo": {
+    "friendlyName": "Django REST Students Backend Lab",
+    "name": "django-rest-students-backend-lab",
+    "type": "Lab",
+    "about": "A two-day lab in which students build a public Django REST API for the supplied Students React Frontend.",
+    "starterCode": "",
+    "solutionCode": "",
+    "deployedSite": ""
+  },
+  "courses": [
+    {
+      "name": "seb",
+      "courseAcronym": "SEB",
+      "courseFullName": "Software Engineering Bootcamp",
+      "logoUrl": "",
+      "microlessons": [
+        {
+          "friendlyName": "Setup",
+          "dirName": "setup",
+          "type": "Exercise",
+          "skill": "Create a Django REST project, virtual environment, and PostgreSQL connection.",
+          "learningObjective": "Set up and verify a Django REST Framework project connected to PostgreSQL.",
+          "videoUrl": "",
+          "videoLengthInMinutes": 0,
+          "estimatedDeliveryTimeInMinutes": 30
+        },
+        {
+          "friendlyName": "Day 1: The Data Layer",
+          "dirName": "day-one-data-layer",
+          "type": "Exercise",
+          "skill": "Define a Django model, apply migrations, and shape data with a serializer.",
+          "learningObjective": "Build and verify a Student model and frontend-compatible serializer.",
+          "videoUrl": "",
+          "videoLengthInMinutes": 0,
+          "estimatedDeliveryTimeInMinutes": 75
+        },
+        {
+          "friendlyName": "Day 2: Build the CRUD API",
+          "dirName": "day-two-crud-api",
+          "type": "Exercise",
+          "skill": "Implement and test list, create, show, update, and delete operations.",
+          "learningObjective": "Build public function-based DRF views for the complete Student CRUD API.",
+          "videoUrl": "",
+          "videoLengthInMinutes": 0,
+          "estimatedDeliveryTimeInMinutes": 75
+        },
+        {
+          "friendlyName": "Connect the Students React Frontend",
+          "dirName": "connect-students-react-frontend",
+          "type": "Exercise",
+          "skill": "Configure CORS and connect an existing Vite application to Django.",
+          "learningObjective": "Complete and verify a persistent CRUD flow from React through Django to PostgreSQL.",
+          "videoUrl": "",
+          "videoLengthInMinutes": 0,
+          "estimatedDeliveryTimeInMinutes": 45
+        },
+        {
+          "friendlyName": "References",
+          "dirName": "references",
+          "type": "Exercise",
+          "skill": "Document, verify, and submit the completed backend.",
+          "learningObjective": "Provide a working repository with endpoint evidence and a correct request trace.",
+          "videoUrl": "",
+          "videoLengthInMinutes": 0,
+          "estimatedDeliveryTimeInMinutes": 15
+        }
+      ],
+      "isHeaderShown": true,
+      "isHeaderModuleNavShown": true,
+      "isHeaderHomeNavShown": true,
+      "isHeaderMicrolessonNavShown": true,
+      "isHeaderMicrolessonVideoLinkShown": false,
+      "isHeaderNavSettingsShown": true,
+      "isFooterCopyrightShown": true,
+      "isFooterLessonNavShown": true,
+      "isStickyNavSettingShown": true,
+      "isStickyNavAllowed": true,
+      "isFixedNavAllowed": true,
+      "isStickyNavDefault": true,
+      "isStickyNavForcedDefault": false,
+      "isFixedNavForcedDefault": false,
+      "isDarkModeSettingShown": true,
+      "isDarkModeAllowed": true,
+      "isLightModeAllowed": true,
+      "isLightModeDefault": true,
+      "isLightModeForcedDefault": false,
+      "isDarkModeForcedDefault": false,
+      "isActivityTimeShown": true
+    },
+    {
+      "name": "fallback",
+      "courseAcronym": "",
+      "courseFullName": "",
+      "logoUrl": "",
+      "microlessons": [
+        {
+          "friendlyName": "Setup",
+          "dirName": "setup",
+          "type": "Exercise",
+          "skill": "Create a Django REST project, virtual environment, and PostgreSQL connection.",
+          "learningObjective": "Set up and verify a Django REST Framework project connected to PostgreSQL.",
+          "videoUrl": "",
+          "videoLengthInMinutes": 0,
+          "estimatedDeliveryTimeInMinutes": 30
+        },
+        {
+          "friendlyName": "Day 1: The Data Layer",
+          "dirName": "day-one-data-layer",
+          "type": "Exercise",
+          "skill": "Define a Django model, apply migrations, and shape data with a serializer.",
+          "learningObjective": "Build and verify a Student model and frontend-compatible serializer.",
+          "videoUrl": "",
+          "videoLengthInMinutes": 0,
+          "estimatedDeliveryTimeInMinutes": 75
+        },
+        {
+          "friendlyName": "Day 2: Build the CRUD API",
+          "dirName": "day-two-crud-api",
+          "type": "Exercise",
+          "skill": "Implement and test list, create, show, update, and delete operations.",
+          "learningObjective": "Build public function-based DRF views for the complete Student CRUD API.",
+          "videoUrl": "",
+          "videoLengthInMinutes": 0,
+          "estimatedDeliveryTimeInMinutes": 75
+        },
+        {
+          "friendlyName": "Connect the Students React Frontend",
+          "dirName": "connect-students-react-frontend",
+          "type": "Exercise",
+          "skill": "Configure CORS and connect an existing Vite application to Django.",
+          "learningObjective": "Complete and verify a persistent CRUD flow from React through Django to PostgreSQL.",
+          "videoUrl": "",
+          "videoLengthInMinutes": 0,
+          "estimatedDeliveryTimeInMinutes": 45
+        },
+        {
+          "friendlyName": "References",
+          "dirName": "references",
+          "type": "Exercise",
+          "skill": "Document, verify, and submit the completed backend.",
+          "learningObjective": "Provide a working repository with endpoint evidence and a correct request trace.",
+          "videoUrl": "",
+          "videoLengthInMinutes": 0,
+          "estimatedDeliveryTimeInMinutes": 15
+        }
+      ],
+      "isHeaderShown": true,
+      "isHeaderModuleNavShown": true,
+      "isHeaderHomeNavShown": true,
+      "isHeaderMicrolessonNavShown": true,
+      "isHeaderMicrolessonVideoLinkShown": false,
+      "isHeaderNavSettingsShown": true,
+      "isFooterCopyrightShown": true,
+      "isFooterLessonNavShown": true,
+      "isStickyNavSettingShown": true,
+      "isStickyNavAllowed": true,
+      "isFixedNavAllowed": true,
+      "isStickyNavDefault": true,
+      "isStickyNavForcedDefault": false,
+      "isFixedNavForcedDefault": false,
+      "isDarkModeSettingShown": true,
+      "isDarkModeAllowed": true,
+      "isLightModeAllowed": true,
+      "isLightModeDefault": true,
+      "isLightModeForcedDefault": false,
+      "isDarkModeForcedDefault": false,
+      "isActivityTimeShown": true
+    }
+  ]
+}
+

@@ -1,0 +1,14 @@
+{
+  "name": "django-rest-students-backend-lab",
+  "version": "1.0.0",
+  "description": "Two-day Django REST backend lab for the Students React Frontend",
+  "scripts": {
+    "mdv": "node md-validate.js"
+  },
+  "type": "module",
+  "author": "General Assembly",
+  "devDependencies": {
+    "ga-mdlint": "^1.0.5"
+  }
+}
+
